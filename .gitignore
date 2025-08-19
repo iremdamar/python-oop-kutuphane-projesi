@@ -1,0 +1,28 @@
+# Python derleme dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+*.pot
+*.log
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+*.cover
+.DS_Store
+
+# Sanal ortam
+.venv/
+
+# IDE dosyaları
+.vscode/
+.idea/
+*.swp
+*.swo
